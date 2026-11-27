@@ -11,5 +11,7 @@ window.APP_CONFIG = {
   supabaseUrl: 'https://dvggubikgkukeawkgzyl.supabase.co',
   supabaseKey: 'sb_publishable_aTAxA1QbUELzUyfWh05NSw_pfVS3bsa', // publishable key (public by design)
   contactEmail: '',         // shown in the footer if set
+  // Credit in the footer of every page.
+  credit: { name: 'Tihomir Junior Lulevik', url: 'https://www.linkedin.com/in/tihomir-lulevik/', label: 'LinkedIn' },
   repoUrl: 'https://github.com/youth-niverse/youth-niverse.github.io', // link to the code, shown on the About page
 };

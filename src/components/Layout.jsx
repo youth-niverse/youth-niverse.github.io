@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Menu, X, FolderOpen, BookOpen, Sparkles, MessagesSquare, Images, Info, LogIn, Shield, Handshake } from 'lucide-react';
+import { Menu, X, FolderOpen, BookOpen, Sparkles, MessagesSquare, Images, Info, LogIn, Shield, Handshake, ExternalLink } from 'lucide-react';
 import { EuFunding } from './Project';
 import { Brand, Avatar } from './ui';
 import { useAuth } from './providers';
@@ -126,7 +126,15 @@ function Footer() {
         <EuFunding />
         <div className="footer-bottom">
           <span>Content shared by members is licensed by its authors. Starter materials: CC BY-SA 4.0.</span>
-          <span>{config.siteName}, {new Date().getFullYear()}</span>
+          <span className="footer-credit">
+            <span>{config.siteName}, {new Date().getFullYear()}</span>
+            {config.credit && (
+              <a href={config.credit.url} target="_blank" rel="noopener noreferrer">
+                Website by <strong>{config.credit.name}</strong>
+                <span className="credit-pill">{config.credit.label || 'Profile'}<ExternalLink aria-hidden="true" /></span>
+              </a>
+            )}
+          </span>
         </div>
       </div>
     </footer>

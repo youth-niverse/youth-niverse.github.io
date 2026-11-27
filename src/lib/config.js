@@ -7,6 +7,7 @@ export const config = {
   supabaseUrl: (raw.supabaseUrl || '').trim(),
   supabaseKey: (raw.supabaseKey || raw.supabaseAnonKey || '').trim(),
   contactEmail: (raw.contactEmail || '').trim(),
+  credit: raw.credit?.name && /^https:\/\//.test(raw.credit.url || '') ? raw.credit : null,
 };
 
 export const isLive = Boolean(config.supabaseUrl && config.supabaseKey);

@@ -530,6 +530,14 @@ main { min-height: 60vh; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 2.5rem; padding-top: 1.25rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: .82rem; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
 
+.footer-credit { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; }
+.footer-credit a { display: inline-flex; align-items: center; gap: .45rem; color: #C9D1E4; text-decoration: none; }
+.footer-credit a strong { color: #fff; font-weight: 700; }
+.footer-credit a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.credit-pill { display: inline-flex; align-items: center; gap: .25rem; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: .05rem .55rem; font-size: .75rem; font-weight: 700; color: #fff; }
+.credit-pill svg { width: 12px; height: 12px; }
+.footer-credit a:hover .credit-pill { background: #fff; color: var(--ink); }
+
 /* ---------- Print (guide pages) ---------- */
 @media print {
   .site-header, .site-footer, .demo-banner, .chapter-toc, .chapter-pager, .no-print, .toasts { display: none !important; }
