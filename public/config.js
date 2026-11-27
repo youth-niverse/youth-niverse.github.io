@@ -11,5 +11,5 @@ window.APP_CONFIG = {
   supabaseUrl: 'https://dvggubikgkukeawkgzyl.supabase.co',
   supabaseKey: 'sb_publishable_aTAxA1QbUELzUyfWh05NSw_pfVS3bsa', // publishable key (public by design)
   contactEmail: '',         // shown in the footer if set
-  repoUrl: 'https://github.com/luleviktihomir49-ops/youth-niverse', // link to the code, shown on the About page
+  repoUrl: 'https://github.com/youth-niverse/youth-niverse.github.io', // link to the code, shown on the About page
 };
