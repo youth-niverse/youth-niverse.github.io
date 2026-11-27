@@ -86,7 +86,7 @@ p { margin: 0 0 1em; }
 }
 .header-inner { display: flex; align-items: center; gap: 1.5rem; height: 68px; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--ink); font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.03em; }
-.brand svg { width: 34px; height: 34px; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; flex: none; }
 .main-nav { display: flex; gap: .25rem; margin-left: auto; }
 .main-nav a {
   color: var(--ink); text-decoration: none; font-weight: 500; padding: .45rem .75rem; border-radius: 999px; white-space: nowrap;

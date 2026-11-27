@@ -6,6 +6,7 @@
 window.APP_CONFIG = {
   siteName: 'Youth-niverse',
   tagline: 'A shared universe for youth workers and AI',
+  logo: 'logos/rico.png',   // logo shown top left on every page (and in the footer)
   // Supabase dashboard > Project Settings > API (or "Connect")
   supabaseUrl: 'https://dvggubikgkukeawkgzyl.supabase.co',
   supabaseKey: 'sb_publishable_aTAxA1QbUELzUyfWh05NSw_pfVS3bsa', // publishable key (public by design)
