@@ -10,5 +10,5 @@ window.APP_CONFIG = {
   supabaseUrl: '',          // e.g. https://abcdefghijkl.supabase.co
   supabaseKey: '',          // the publishable key (sb_publishable_...) or the legacy "anon public" key
   contactEmail: '',         // shown in the footer if set
-  repoUrl: '',              // link to the code on GitHub, shown on the About page
+  repoUrl: 'https://github.com/luleviktihomir49-ops/agorai', // link to the code, shown on the About page
 };
