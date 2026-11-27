@@ -154,4 +154,4 @@ Our team just finished [project or activity]. Suggest a [45]-minute team review 
 
 Tip: Write down your decisions and add them to your team's shared learning log.
 
-*From AgorAI — share, adapt and improve. License: CC BY-SA 4.0.*
+*From Youth-niverse — share, adapt and improve. License: CC BY-SA 4.0.*

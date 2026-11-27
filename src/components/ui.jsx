@@ -6,12 +6,14 @@ import { hashHue, initials, timeAgo, fullDate } from '../lib/format';
 import { config } from '../lib/config';
 
 export function Logo({ size = 34 }) {
-  // Six people standing in a circle: the agora.
+  // Six worlds on one orbit around a shared centre: the youth work universe.
   const dots = ['#FFD84D', '#FFA6C2', '#86E3C6', '#AFD2FF', '#FFC690', '#FFFFFF'];
   return (
     <svg viewBox="0 0 64 64" width={size} height={size} aria-hidden="true">
       <rect width="64" height="64" rx="16" fill="#1B2A4A" />
       <g transform="translate(32 32)">
+        <circle r="17" fill="none" stroke="#FFFFFF" strokeOpacity=".22" strokeWidth="1.5" />
+        <circle r="3.2" fill="#FFFFFF" />
         {dots.map((c, i) => {
           const a = (i * Math.PI) / 3 - Math.PI / 2;
           return <circle key={c} cx={Math.cos(a) * 17} cy={Math.sin(a) * 17} r="5.2" fill={c} />;
@@ -31,7 +33,7 @@ export function Brand() {
 }
 
 export function Avatar({ profile, size }) {
-  if (!profile) return <span className={`avatar team ${size || ''}`} aria-hidden="true">Ai</span>;
+  if (!profile) return <span className={`avatar team ${size || ''}`} aria-hidden="true">Yn</span>;
   return (
     <span className={`avatar c${hashHue(profile.id || profile.display_name)} ${size || ''}`} aria-hidden="true">
       {initials(profile.display_name)}

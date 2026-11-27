@@ -96,7 +96,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <div>
-              <h2 id="spaces-title">Six spaces, one square</h2>
+              <h2 id="spaces-title">Six spaces, one universe</h2>
               <p>Everything is free to read and download. Join to upload, comment and add tools.</p>
             </div>
           </div>
@@ -207,7 +207,7 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <div>
-              <h2 id="grow-title">How the square keeps growing</h2>
+              <h2 id="grow-title">An expanding universe</h2>
               <p>The project ends; the platform does not. It grows with every member who adds something.</p>
             </div>
             <Link to="/join" className="btn btn-blue"><Upload aria-hidden="true" />Join and contribute</Link>

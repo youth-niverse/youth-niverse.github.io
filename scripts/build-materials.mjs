@@ -11,12 +11,12 @@ import { marked } from 'marked';
 const root = resolve(import.meta.dirname, '..');
 const srcDir = join(root, 'materials-src');
 const outDir = join(root, 'public', 'materials');
-const workDir = join(tmpdir(), 'agorai-materials');
+const workDir = join(tmpdir(), 'youth-niverse-materials');
 mkdirSync(outDir, { recursive: true });
 mkdirSync(workDir, { recursive: true });
 
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const LICENCE = /\n\*From AgorAI[^\n]*\*\s*$/;
+const LICENCE = /\n\*From Youth-niverse[^\n]*\*\s*$/;
 
 const css = `
 @page { size: A4; margin: 18mm 16mm 20mm; }
@@ -53,8 +53,8 @@ li:has(> input[type=checkbox]) { list-style: none; }
 function page(title, body) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
-<style>${css}</style></head><body><div class="brand"><i></i>AgorAI</div>${body}
-<p class="licence">From AgorAI, the open square for youth workers and AI. Share, adapt and improve. Licence: CC BY-SA 4.0.</p></body></html>`;
+<style>${css}</style></head><body><div class="brand"><i></i>Youth-niverse</div>${body}
+<p class="licence">From Youth-niverse, a shared universe for youth workers and AI. Share, adapt and improve. Licence: CC BY-SA 4.0.</p></body></html>`;
 }
 
 function promptCardsHtml(md) {
@@ -94,7 +94,7 @@ for (const file of readdirSync(srcDir).filter((f) => f.endsWith('.md'))) {
   if (name === 'ai-policy-template') {
     // Plain HTML (no web fonts) converts more cleanly to Word.
     const plain = join(workDir, `${name}-plain.html`);
-    writeFileSync(plain, `<!doctype html><html><head><meta charset="utf-8"><title>${title}</title></head><body style="font-family: Arial; font-size: 11pt">${marked.parse(md)}<p><i>From AgorAI. Licence: CC BY-SA 4.0.</i></p></body></html>`);
+    writeFileSync(plain, `<!doctype html><html><head><meta charset="utf-8"><title>${title}</title></head><body style="font-family: Arial; font-size: 11pt">${marked.parse(md)}<p><i>From Youth-niverse. Licence: CC BY-SA 4.0.</i></p></body></html>`);
     execFileSync('textutil', ['-convert', 'docx', plain, '-output', join(outDir, `${name}.docx`)]);
     console.log('DOCX', name);
   }

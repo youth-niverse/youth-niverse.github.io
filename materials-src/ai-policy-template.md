@@ -117,7 +117,7 @@ Under the EU AI Act, the AI-literacy provision (Article 4) has applied since 2 F
 
 - offer an introduction to this policy and to safe AI use for all new staff and volunteers;
 - organise [number] learning sessions on AI per year, for example on prompting, data protection, bias and AI with young people;
-- share good practice and lessons learned in [team meetings / a shared folder / the AgorAI platform];
+- share good practice and lessons learned in [team meetings / a shared folder / the Youth-niverse platform];
 - keep a simple record of the AI training our team has received.
 
 ## 11. Approved tools
@@ -150,4 +150,4 @@ Safeguarding concerns are always handled according to our safeguarding policy: [
 - Data protection contact: [name, role, email].
 - Safeguarding contact: [name, role, email].
 
-*From AgorAI — share, adapt and improve. License: CC BY-SA 4.0.*
+*From Youth-niverse — share, adapt and improve. License: CC BY-SA 4.0.*

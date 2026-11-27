@@ -5,8 +5,8 @@ import { seedTools, seedThreads, seedResources, seedPhotos } from '../../data/se
 import manifest from '../../data/materials-manifest.json';
 import { ApiError, bundledUrl, matches } from './shared';
 
-const KEY = 'agorai-demo-v2';
-const SESSION_KEY = 'agorai-demo-session';
+const KEY = 'youthniverse-demo-v1';
+const SESSION_KEY = 'youthniverse-demo-session';
 const listeners = new Set();
 const blobUrls = new Map();
 
@@ -82,7 +82,7 @@ function emit(event) {
 }
 
 async function hash(text) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`agorai-demo:${text}`));
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`youthniverse-demo:${text}`));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 

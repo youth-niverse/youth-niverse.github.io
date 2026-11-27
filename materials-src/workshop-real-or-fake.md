@@ -161,9 +161,9 @@ Sit in a circle. Use two or three of the debrief questions below. Give each part
 ## Follow-up ideas
 
 - Ask participants to bring one surprising post they saw during the week, and check it together with the four steps.
-- Run the "Bias detective" activity from the AgorAI prompt cards to explore stereotypes in AI images.
+- Run the "Bias detective" activity from the Youth-niverse prompt cards to explore stereotypes in AI images.
 - Invite participants to create a poster or short video about the four steps for younger groups.
 - Train interested participants as peer educators who co-facilitate the workshop next time.
 - Share the help contacts with parents and guardians, with a short note about the workshop.
 
-*From AgorAI — share, adapt and improve. License: CC BY-SA 4.0.*
+*From Youth-niverse — share, adapt and improve. License: CC BY-SA 4.0.*

@@ -151,8 +151,8 @@ Go through this list before you show or publish your app.
 
 - **Keep going:** groups that want to continue can meet again to test with real users and improve their app.
 - **Publish carefully:** before an app goes public, review it with the checklist, add a privacy notice and ask for a security check.
-- **Share your learning:** post your app brief, what worked and what didn't on the AgorAI platform.
+- **Share your learning:** post your app brief, what worked and what didn't on the Youth-niverse platform.
 - **Go deeper:** explore a session on how AI coding agents work, or invite a developer to review the apps with the group.
 - **Reflect:** use the Youthpass key competences, especially digital, entrepreneurship and learning to learn, to help participants describe what they learned.
 
-*From AgorAI — share, adapt and improve. License: CC BY-SA 4.0.*
+*From Youth-niverse — share, adapt and improve. License: CC BY-SA 4.0.*

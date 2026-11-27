@@ -1,6 +1,6 @@
-# AgorAI: the open square for youth workers and AI
+# Youth-niverse: a shared universe for youth workers and AI
 
-**Live site:** https://luleviktihomir49-ops.github.io/agorai/
+**Live site:** https://luleviktihomir49-ops.github.io/youth-niverse/
 
 An international, free platform where youth workers share educational resources and good practices, read the project guide, discover AI tools and talk to each other.
 
@@ -29,7 +29,7 @@ Members also get a profile, can report content, and moderators get a moderation 
 1. Create a free account at [supabase.com](https://supabase.com) and a **New project** (choose a region in Europe). Wait until it is ready.
 2. Open **SQL Editor → New query**, paste the whole content of [`supabase/setup.sql`](supabase/setup.sql) and click **Run**. This creates the tables, the security rules, the file storage and the starter content.
 3. Open **Authentication → URL Configuration**:
-   - **Site URL:** the address of the website, `https://luleviktihomir49-ops.github.io/agorai/`
+   - **Site URL:** the address of the website, `https://luleviktihomir49-ops.github.io/youth-niverse/`
    - **Redirect URLs:** add the same address.
 4. Open **Authentication → Sign In / Providers → Email**. The free plan can only send a few emails per hour. For a smooth start, turn **Confirm email** off (people can join immediately), or connect your own email service under **Authentication → Emails → SMTP settings**.
 5. Open **Project Settings → API Keys** (or the **Connect** button) and copy the **Project URL** and the **publishable** key (or the legacy **anon public** key). Paste them into [`public/config.js`](public/config.js):

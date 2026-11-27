@@ -1,4 +1,4 @@
-// AgorAI guide content: metadata and illustrative case studies.
+// Youth-niverse guide content: metadata and illustrative case studies.
 // Chapters are intentionally empty (the guide itself is provided separately).
 // Content strings are Markdown inside template literals.
 
@@ -102,7 +102,7 @@ Participants realised that their eyes alone were not reliable. Many said they wo
 
 ## Try it yourself
 
-- Use the "Real or fake?" workshop plan in the AgorAI materials.
+- Use the "Real or fake?" workshop plan in the Youth-niverse materials.
 - Start with a game, not a lecture.
 - Prepare a short list of local help services before the session.
 - Invite participants who enjoyed it to become peer educators.`,
@@ -195,7 +195,7 @@ By Sunday evening, the council had a working first version they were proud to sh
 
 ## Try it yourself
 
-- Use the "Build a mini app with AI in 3 hours" workshop plan in the AgorAI materials.
+- Use the "Build a mini app with AI in 3 hours" workshop plan in the Youth-niverse materials.
 - Start with the brief, not the tool.
 - Test with people who did not build the app.
 - Decide before launch who will look after it.`,

@@ -1,5 +1,5 @@
 -- =====================================================================
--- AgorAI database setup for Supabase
+-- Youth-niverse database setup for Supabase
 -- How to use: Supabase dashboard > SQL Editor > New query > paste the
 -- whole of supabase/setup.sql (this schema + starter content) > Run.
 -- It is safe to run again: nothing is deleted, starter rows are skipped
@@ -351,14 +351,14 @@ on conflict (id) do update set
   file_size_limit = excluded.file_size_limit,
   allowed_mime_types = excluded.allowed_mime_types;
 
-drop policy if exists "agorai members upload to own folder" on storage.objects;
-create policy "agorai members upload to own folder" on storage.objects for insert to authenticated
+drop policy if exists "youth-niverse members upload to own folder" on storage.objects;
+create policy "youth-niverse members upload to own folder" on storage.objects for insert to authenticated
   with check (bucket_id in ('resources', 'gallery') and (storage.foldername(name))[1] = (select auth.uid())::text);
 
-drop policy if exists "agorai members see own files" on storage.objects;
-create policy "agorai members see own files" on storage.objects for select to authenticated
+drop policy if exists "youth-niverse members see own files" on storage.objects;
+create policy "youth-niverse members see own files" on storage.objects for select to authenticated
   using (bucket_id in ('resources', 'gallery') and ((storage.foldername(name))[1] = (select auth.uid())::text or public.is_moderator()));
 
-drop policy if exists "agorai members delete own files" on storage.objects;
-create policy "agorai members delete own files" on storage.objects for delete to authenticated
+drop policy if exists "youth-niverse members delete own files" on storage.objects;
+create policy "youth-niverse members delete own files" on storage.objects for delete to authenticated
   using (bucket_id in ('resources', 'gallery') and ((storage.foldername(name))[1] = (select auth.uid())::text or public.is_moderator()));

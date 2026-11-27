@@ -10,7 +10,7 @@ const manifest = JSON.parse(readFileSync(join(root, 'src/data/materials-manifest
 
 // Stable ids so running the file twice never duplicates starter rows.
 function uuid(key) {
-  const h = createHash('sha1').update(`agorai:${key}`).digest('hex');
+  const h = createHash('sha1').update(`youth-niverse:${key}`).digest('hex');
   return `${h.slice(0, 8)}-${h.slice(8, 12)}-5${h.slice(13, 16)}-${(8 + (parseInt(h[16], 16) % 4)).toString(16)}${h.slice(17, 20)}-${h.slice(20, 32)}`;
 }
 const q = (v) => (v === null || v === undefined ? 'null' : `'${String(v).replace(/'/g, "''")}'`);

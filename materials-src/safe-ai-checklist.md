@@ -38,4 +38,4 @@ Use this checklist when you plan, run and follow up an activity that involves AI
 - [ ] We are open with participants, partners and the public about how we use AI.
 - [ ] We review our policy and practice at least once a year.
 
-*From AgorAI — share, adapt and improve. License: CC BY-SA 4.0.*
+*From Youth-niverse — share, adapt and improve. License: CC BY-SA 4.0.*

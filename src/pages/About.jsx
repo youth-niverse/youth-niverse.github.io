@@ -26,8 +26,8 @@ export default function About() {
 
         <section className="about-grid" style={{ marginBottom: '4rem' }}>
           <div className="prose">
-            <h2 style={{ marginTop: 0 }}>Why a square?</h2>
-            <p>In ancient Greek cities the <em>agora</em> was the open square where people met, traded and discussed what mattered. {config.siteName} is that square for youth work in the age of AI: a place to bring what you made, take what you need, and talk it through with colleagues from other countries.</p>
+            <h2 style={{ marginTop: 0 }}>Why Youth-niverse?</h2>
+            <p>Youth + universe. Every youth worker carries a small world of methods, languages, stories and experiments. {config.siteName} brings those worlds into one shared universe for youth work in the age of AI: a place to bring what you made, take what you need, and talk it through with colleagues from other countries.</p>
             <p>Youth workers everywhere are asking the same questions. Which AI tools are safe to use with young people? How do we keep the human connection at the centre? How do we teach young people to tell what is real? Answers exist, but they are scattered across countries, languages and organisations. This platform collects them in one place and keeps them open.</p>
             <h2>What you will find</h2>
             <ul>

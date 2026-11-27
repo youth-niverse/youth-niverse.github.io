@@ -1,10 +1,10 @@
 import { photos } from './photos.js';
 
-// Starter content for AgorAI.
+// Starter content for Youth-niverse.
 // Used in two places:
 //  1. demo mode (no Supabase configured) loads it into the browser;
 //  2. scripts/build-seed.mjs turns it into SQL appended to supabase/schema.sql.
-// Seeded items have no author and show as "AgorAI team".
+// Seeded items have no author and show as "Youth-niverse team".
 
 export const seedTools = [
   {
@@ -177,7 +177,7 @@ export const seedTools = [
   },
   {
     name: 'Claude Code', url: 'https://claude.com/claude-code', category: 'app-builders', pricing: 'paid',
-    summary: 'AI coding agent that writes, runs and fixes real code from instructions. AgorAI itself was built with it.',
+    summary: 'AI coding agent that writes, runs and fixes real code from instructions. Youth-niverse itself was built with it.',
     use_cases: 'Build and maintain a real website or tool with a volunteer who is comfortable with a terminal.\nAsk it to explain existing code so a new volunteer can take over a project.',
     tags: ['coding', 'agents'],
   },
@@ -245,10 +245,10 @@ export const seedTools = [
 
 export const seedThreads = [
   {
-    title: 'Welcome to AgorAI: introduce yourself here',
+    title: 'Welcome to Youth-niverse: introduce yourself here',
     category: 'introduction',
     pinned: true,
-    body: 'This is the meeting point of the square. Reply with a short introduction so others can find you:\n\n1. Your name and the country you work in\n2. What kind of youth work you do (youth centre, exchanges, trainings, street work, online...)\n3. One thing you would like to learn about AI, and one thing you could share\n\nIt is fine to write in simple English. Nobody here is judging your grammar.',
+    body: 'This is where everyone says hello. Reply with a short introduction so others can find you:\n\n1. Your name and the country you work in\n2. What kind of youth work you do (youth centre, exchanges, trainings, street work, online...)\n3. One thing you would like to learn about AI, and one thing you could share\n\nIt is fine to write in simple English. Nobody here is judging your grammar.',
   },
   {
     title: 'Which AI tool saved you the most time this month?',
@@ -263,7 +263,7 @@ export const seedThreads = [
     body: 'Some youth workers add a line to the infopack, some say it at the start of the activity, some label every AI image. What works for you, and how do young people react? Share your wording if you have a good one.',
   },
   {
-    title: 'What should AgorAI add next?',
+    title: 'What should Youth-niverse add next?',
     category: 'idea',
     pinned: false,
     body: 'The platform grows with its users. Ideas so far: an events calendar, versions in more languages, a mentoring corner for new youth workers, monthly online meet-ups. Add your idea or vote for one by replying.',
