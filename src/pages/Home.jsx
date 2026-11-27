@@ -9,6 +9,7 @@ import { THREAD_CATEGORIES, labelOf, RESOURCE_KINDS } from '../lib/taxonomy';
 import { plural, timeAgo } from '../lib/format';
 import { useAsync, useTitle, Byline, FileTile } from '../components/ui';
 import { ToolCard } from './Tools';
+import { PartnersStrip } from '../components/Project';
 
 const NOTE_COLORS = ['var(--sun)', 'var(--pink)', 'var(--mint)', 'var(--sky)', 'var(--peach)', 'var(--sun)'];
 const TILTS = ['-2.2deg', '1.6deg', '-1deg', '2.4deg', '-1.8deg', '1.2deg'];
@@ -146,7 +147,20 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" aria-label="Latest">
+      <section className="section" aria-labelledby="partners-title">
+        <div className="wrap">
+          <div className="section-head">
+            <div>
+              <h2 id="partners-title">Made together by</h2>
+              <p>Youth organisations from across Europe, in an Erasmus+ project co-funded by the European Union.</p>
+            </div>
+            <Link to="/project" className="btn btn-ghost">About the project</Link>
+          </div>
+          <PartnersStrip />
+        </div>
+      </section>
+
+      <section className="section section-alt" aria-label="Latest">
         <div className="wrap two-col">
           <div>
             <div className="section-head">
@@ -190,7 +204,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section-alt" aria-labelledby="tools-title">
+      <section className="section" aria-labelledby="tools-title">
         <div className="wrap">
           <div className="section-head">
             <div>
@@ -205,7 +219,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="grow-title">
+      <section className="section section-alt" aria-labelledby="grow-title">
         <div className="wrap">
           <div className="section-head">
             <div>

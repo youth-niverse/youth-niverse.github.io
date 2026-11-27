@@ -6,3 +6,4 @@ dist/
 # originals: the PDF is published from public/materials, photos from public/gallery
 source-docs/
 photos/
+/logos/

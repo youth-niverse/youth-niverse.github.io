@@ -15,6 +15,7 @@ import Thread from './pages/Thread';
 import ThreadNew from './pages/ThreadNew';
 import Gallery from './pages/Gallery';
 import About from './pages/About';
+import Project from './pages/Project';
 import { Login, Join, Forgot } from './pages/Auth';
 import Account from './pages/Account';
 import Person from './pages/Person';
@@ -39,6 +40,7 @@ export default function App() {
         <Route path="community/new" element={<ThreadNew />} />
         <Route path="community/:id" element={<Thread />} />
         <Route path="gallery" element={<Gallery />} />
+        <Route path="project" element={<Project />} />
         <Route path="about" element={<About />} />
         <Route path="login" element={<Login />} />
         <Route path="join" element={<Join />} />

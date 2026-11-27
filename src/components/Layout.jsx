@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Menu, X, FolderOpen, BookOpen, Sparkles, MessagesSquare, Images, Info, LogIn, Shield } from 'lucide-react';
+import { Menu, X, FolderOpen, BookOpen, Sparkles, MessagesSquare, Images, Info, LogIn, Shield, Handshake } from 'lucide-react';
+import { EuFunding } from './Project';
 import { Brand, Avatar } from './ui';
 import { useAuth } from './providers';
 import { api } from '../lib/api';
@@ -12,6 +13,7 @@ export const NAV = [
   { to: '/tools', label: 'AI tools', icon: Sparkles },
   { to: '/community', label: 'Community', icon: MessagesSquare },
   { to: '/gallery', label: 'Gallery', icon: Images },
+  { to: '/project', label: 'Project', icon: Handshake },
   { to: '/about', label: 'About', icon: Info },
 ];
 
@@ -112,7 +114,8 @@ function Footer() {
           <div>
             <h2>The platform</h2>
             <ul>
-              <li><Link to="/about">About the project</Link></li>
+              <li><Link to="/project">The project and partners</Link></li>
+              <li><Link to="/about">About the platform</Link></li>
               <li><Link to="/about#built-with-ai">How we built it with AI</Link></li>
               <li><Link to="/about#community-rules">Community rules</Link></li>
               {isModerator && <li><Link to="/moderation">Moderation</Link></li>}
@@ -120,6 +123,7 @@ function Footer() {
             </ul>
           </div>
         </div>
+        <EuFunding />
         <div className="footer-bottom">
           <span>Content shared by members is licensed by its authors. Starter materials: CC BY-SA 4.0.</span>
           <span>{config.siteName}, {new Date().getFullYear()}</span>
