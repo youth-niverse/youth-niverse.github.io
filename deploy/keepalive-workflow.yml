@@ -1,0 +1,23 @@
+# Free Supabase projects pause after about a week without activity.
+# This makes one tiny read request every 3 days so the platform stays online between visits.
+name: Keep database awake
+
+on:
+  schedule:
+    - cron: '17 6 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ping Supabase (skipped until public/config.js is filled in)
+        run: |
+          URL=$(node -e "global.window={};require('vm').runInThisContext(require('fs').readFileSync('public/config.js','utf8'));process.stdout.write(window.APP_CONFIG.supabaseUrl||'')")
+          KEY=$(node -e "global.window={};require('vm').runInThisContext(require('fs').readFileSync('public/config.js','utf8'));process.stdout.write(window.APP_CONFIG.supabaseKey||'')")
+          if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Database not configured yet"; exit 0; fi
+          curl -fsS "$URL/rest/v1/tools?select=id&limit=1" -H "apikey: $KEY" > /dev/null && echo "Database is awake"

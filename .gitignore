@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.claude/
+# originals: the PDF is published from public/materials, photos from public/gallery
+source-docs/
+photos/
