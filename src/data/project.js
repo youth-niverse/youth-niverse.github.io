@@ -4,8 +4,9 @@
 
 export const project = {
   // Official project title and details, shown on the Project page when filled in.
-  title: '',
-  number: '',
+  title: 'AIvolution – Youth Leading the Change',
+  number: '2026-1-PL01-KA153-YOU-000389706',
+  action: 'Erasmus+ KA153, mobility of youth workers',
   dates: '',
   place: '',
 
@@ -13,14 +14,14 @@ export const project = {
     logo: 'logos/erasmus-plus.png',
     logoAlt: 'Co-funded by the Erasmus+ Programme of the European Union',
     // Name of the National Agency that granted the project, e.g. the Erasmus+ National Agency of the applicant's country.
-    grantingAuthority: '',
+    grantingAuthority: 'the Foundation for the Development of the Education System (FRSE)',
   },
 
   organisations: [
     {
       name: 'Rico',
       short: 'Rico',
-      country: '',
+      country: 'PL',
       logo: 'logos/rico.png',
       links: [],
     },
@@ -61,5 +62,5 @@ export const project = {
 
 export function euDisclaimer() {
   const authority = project.funding.grantingAuthority || 'the granting authority';
-  return `Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or ${authority}. Neither the European Union nor ${project.funding.grantingAuthority ? authority : 'the granting authority'} can be held responsible for them.`;
+  return `Co-funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or ${authority}. Neither the European Union nor the granting authority can be held responsible for them.`;
 }

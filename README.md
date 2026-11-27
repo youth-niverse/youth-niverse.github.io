@@ -20,7 +20,7 @@ Members also get a profile, can report content, and moderators get a moderation 
 
 ## How it works
 
-- **Website:** React + Vite, a static site hosted for free on GitHub Pages (`gh-pages` branch). Mobile-first, keyboard accessible, readable typography (Atkinson Hyperlegible).
+- **Website:** React + Vite, a static site hosted for free on GitHub Pages, built and published automatically by GitHub Actions on every push to `main`. Mobile-first, keyboard accessible, readable typography (Atkinson Hyperlegible).
 - **Database, accounts and file storage:** [Supabase](https://supabase.com) (free plan). All permissions are enforced in the database with row-level security (`supabase/schema.sql`): everyone can read, members can add, only the author or a moderator can change or delete.
 - **Preview mode:** until Supabase is connected, the site runs in preview mode and saves everything only in the visitor's own browser. A yellow bar says so.
 
@@ -38,7 +38,7 @@ Members also get a profile, can report content, and moderators get a moderation 
    supabaseKey: 'sb_publishable_...',
    ```
    These two values are meant to be public. **Never** paste the `service_role` or secret key anywhere in this project.
-6. Publish the change: `git commit -am "Connect database" && git push && npm run deploy`. The site updates in about a minute and the yellow preview bar disappears.
+6. Publish the change: `git commit -am "Connect database" && git push` (or edit the file on GitHub). The site updates in about a minute and the yellow preview bar disappears.
 7. Create your own account on the website, then make yourself an admin in the SQL Editor:
    ```sql
    update public.profiles set role = 'admin'
@@ -71,8 +71,8 @@ Then open http://localhost:5173.
 ## Keeping it alive after the project
 
 - Hosting costs nothing: GitHub Pages and the Supabase free plan.
-- Free Supabase projects pause after about a week without visits (you can restore a paused project from the Supabase dashboard). The **Keep database awake** workflow in [`deploy/`](deploy/README.md) pings it every 3 days once you switch it on. GitHub turns off scheduled workflows in repositories with no commits for 60 days; if that happens, re-enable it under **Actions**.
-- Publishing updates: `npm run deploy` builds the site and pushes it to the `gh-pages` branch. To deploy automatically on every push instead, see [`deploy/README.md`](deploy/README.md).
+- Free Supabase projects pause after about a week without visits (you can restore a paused project from the Supabase dashboard). The **Keep database awake** workflow (`.github/workflows/keepalive.yml`) pings it every 3 days. GitHub turns off scheduled workflows in repositories with no commits for 60 days; if that happens, re-enable it under **Actions**.
+- Publishing updates: every push to `main` (including edits made on github.com) is built and published by `.github/workflows/deploy.yml`.
 - The code is open: other organisations can fork it, translate it and run their own version.
 
 ## How it was built

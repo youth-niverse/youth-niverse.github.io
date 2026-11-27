@@ -10,6 +10,7 @@ import { plural, timeAgo } from '../lib/format';
 import { useAsync, useTitle, Byline, FileTile } from '../components/ui';
 import { ToolCard } from './Tools';
 import { PartnersStrip } from '../components/Project';
+import { project } from '../data/project';
 
 const NOTE_COLORS = ['var(--sun)', 'var(--pink)', 'var(--mint)', 'var(--sky)', 'var(--peach)', 'var(--sun)'];
 const TILTS = ['-2.2deg', '1.6deg', '-1deg', '2.4deg', '-1.8deg', '1.2deg'];
@@ -152,7 +153,7 @@ export default function Home() {
           <div className="section-head">
             <div>
               <h2 id="partners-title">Made together by</h2>
-              <p>Youth organisations from across Europe, in an Erasmus+ project co-funded by the European Union.</p>
+              <p>Youth organisations from across Europe, in the Erasmus+ project <em>{project.title}</em>, co-funded by the European Union.</p>
             </div>
             <Link to="/project" className="btn btn-ghost">About the project</Link>
           </div>

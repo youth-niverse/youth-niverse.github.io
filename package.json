@@ -10,7 +10,7 @@
     "seed:sql": "node scripts/build-seed.mjs",
     "materials": "node scripts/build-materials.mjs",
     "photos": "node scripts/build-photos.mjs && node scripts/build-seed.mjs",
-    "deploy": "vite build && cp dist/index.html dist/404.html && touch dist/.nojekyll && cd dist && git init -q -b gh-pages && git add -A && git -c user.name=\"$(cd .. && git config user.name)\" -c user.email=\"$(cd .. && git config user.email)\" commit -qm deploy && git push -fq \"$(cd .. && git remote get-url origin)\" gh-pages && rm -rf .git"
+    "deploy": "git push && echo 'Pushed. GitHub Actions builds and publishes the site in about a minute.'"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

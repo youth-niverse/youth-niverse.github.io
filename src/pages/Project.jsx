@@ -7,13 +7,14 @@ import { useTitle } from '../components/ui';
 import { OrgCard, TeamCard, EuFunding } from '../components/Project';
 
 export default function Project() {
-  useTitle('The project');
+  useTitle(project.title || 'The project');
   const facts = [
     project.title && ['Project', project.title],
     project.number && ['Project number', project.number],
     project.dates && ['When', project.dates],
     project.place && ['Where', project.place],
-    ['Programme', 'Erasmus+, co-funded by the European Union'],
+    ['Programme', project.action || 'Erasmus+'],
+    ['Funding', 'Co-funded by the European Union'],
   ].filter(Boolean);
 
   return (
@@ -21,10 +22,11 @@ export default function Project() {
       <div className="wrap">
         <header className="page-head">
           <div>
-            <h1>The project</h1>
+            <h1>{project.title || 'The project'}</h1>
             <p>
               {config.siteName} was created by youth workers from {project.organisations.length} youth organisations in different countries
-              during an Erasmus+ youth project. It was selected as the best result of the project and is now its official online home.
+              during the Erasmus+ project {project.title ? <em>{project.title}</em> : 'behind it'}. It was selected as the best result of the
+              project and is now its official online home.
             </p>
           </div>
         </header>
