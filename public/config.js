@@ -7,8 +7,8 @@ window.APP_CONFIG = {
   siteName: 'Youth-niverse',
   tagline: 'A shared universe for youth workers and AI',
   // Supabase dashboard > Project Settings > API (or "Connect")
-  supabaseUrl: '',          // e.g. https://abcdefghijkl.supabase.co
-  supabaseKey: '',          // the publishable key (sb_publishable_...) or the legacy "anon public" key
+  supabaseUrl: 'https://dvggubikgkukeawkgzyl.supabase.co',
+  supabaseKey: 'sb_publishable_aTAxA1QbUELzUyfWh05NSw_pfVS3bsa', // publishable key (public by design)
   contactEmail: '',         // shown in the footer if set
   repoUrl: 'https://github.com/luleviktihomir49-ops/youth-niverse', // link to the code, shown on the About page
 };

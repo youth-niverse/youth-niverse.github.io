@@ -11,7 +11,8 @@ const sb = isLive
   })
   : null;
 
-const AUTHOR = 'author:profiles(id, display_name, country, organisation)';
+// '!author_id' tells Supabase which link to profiles to use (likes and votes also link to profiles).
+const AUTHOR = 'author:profiles!author_id(id, display_name, country, organisation)';
 
 function must({ data, error, count }) {
   if (error) throw toApiError(error);
@@ -311,7 +312,7 @@ export const api = {
       must(await sb.from('reports').insert({ target_type, target_id, reason, reporter_id: user.id }));
     },
     async list() {
-      return must(await sb.from('reports').select('*, reporter:profiles(id, display_name)').order('created_at', { ascending: false }).limit(200));
+      return must(await sb.from('reports').select('*, reporter:profiles!reporter_id(id, display_name)').order('created_at', { ascending: false }).limit(200));
     },
     async resolve(id) {
       must(await sb.from('reports').update({ status: 'resolved' }).eq('id', id));

@@ -14,13 +14,15 @@ const NOTE_COLORS = ['var(--sun)', 'var(--pink)', 'var(--mint)', 'var(--sky)', '
 const TILTS = ['-2.2deg', '1.6deg', '-1deg', '2.4deg', '-1.8deg', '1.2deg'];
 
 async function loadHome() {
-  const [stats, resources, threads, tools] = await Promise.all([
+  // Each part loads on its own, so one failing request does not blank the whole page.
+  const [stats, resources, threads, tools] = await Promise.allSettled([
     api.stats(),
     api.resources.list({ limit: 4 }),
     api.threads.list({ limit: 6 }),
     api.tools.list(),
   ]);
-  return { stats, resources, threads, tools };
+  const value = (r, fallback) => (r.status === 'fulfilled' ? r.value : fallback);
+  return { stats: value(stats, null), resources: value(resources, []), threads: value(threads, []), tools: value(tools, []) };
 }
 
 function buildNotes({ resources, threads, tools }) {
