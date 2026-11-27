@@ -490,7 +490,10 @@ main { min-height: 60vh; }
 .partners-strip strong { display: block; line-height: 1.25; }
 .partners-strip small { color: var(--ink-2); }
 .org-logo { object-fit: contain; border-radius: 12px; flex: none; background: var(--surface); }
-.org-mark { display: grid; place-items: center; flex: none; border-radius: 14px; background: var(--c); font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+.org-stamp { flex: none; overflow: visible; transform: rotate(var(--tilt, 0deg)); filter: drop-shadow(0 3px 5px rgba(27, 42, 74, .22)); transition: transform .2s ease; }
+.partners-strip a:hover .org-stamp, .org-card:hover .org-stamp { transform: rotate(0deg) scale(1.06); }
+.stamp-letters { font-family: var(--display); font-weight: 700; fill: #fff; stroke: #1B2A4A; stroke-width: 7px; stroke-linejoin: round; paint-order: stroke; letter-spacing: -0.02em; }
+.stamp-code { font-family: var(--body); font-weight: 700; font-size: 8.5px; fill: #fff; letter-spacing: .06em; }
 .org-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 1rem; }
 .org-card { display: flex; flex-direction: column; gap: .9rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-l); padding: 1.25rem; }
 .org-card h3 { font-size: 1.05rem; margin: 0 0 .2rem; }
